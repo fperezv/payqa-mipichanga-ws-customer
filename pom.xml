@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>pe.com.mipichanga</groupId>
+    <artifactId>payqa-mipichanga-ws-customer</artifactId>
+    <packaging>pom</packaging>
+    <version>1.1.7</version>
+
+    <modules>
+        <module>payqa-mipichanga-ws-customer-domain</module>
+        <module>payqa-mipichanga-ws-customer-infrastructure</module>
+        <module>payqa-mipichanga-ws-customer-service</module>
+        <module>payqa-mipichanga-ws-customer-api</module>
+    </modules>
+
+    <name>payqa-mipichanga-ws-customer</name>
+
+    <parent>
+        <groupId>dev.payqa.scaffolding</groupId>
+        <artifactId>payqa-scaffolding-lib-parent</artifactId>
+        <version>1.4.0</version>
+        <relativePath/>
+    </parent>
+
+    <properties>
+        <security.version>1.1.8</security.version>
+        <java.version>11</java.version>
+    </properties>
+
+</project>
